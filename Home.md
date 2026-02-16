@@ -27,15 +27,15 @@ Como usuario consumidor, quiero generar automáticamente una lista de compras a 
 Feature: Generar lista de compras
 
 Scenario: Generación exitosa  
-  Given el usuario selecciona una receta existente  
-  When genera la lista de compras  
-  Then el sistema crea una lista con los ingredientes de la receta  
-  And no incluye duplicados  
+Given el usuario selecciona una receta existente  
+When genera la lista de compras  
+Then el sistema crea una lista con los ingredientes de la receta  
+And no incluye duplicados  
 
 Scenario: Receta inexistente  
-  Given la receta no existe o fue eliminada  
-  When intenta generar la lista  
-  Then el sistema muestra un mensaje de error  
+Given la receta no existe o fue eliminada  
+When intenta generar la lista  
+Then el sistema muestra un mensaje de error  
 
 ---
 
@@ -54,14 +54,14 @@ Como usuario consumidor, quiero marcar ingredientes como "ya tengo en casa" para
 Feature: Marcar ingredientes disponibles
 
 Scenario: Marcado exitoso  
-  Given el usuario tiene una lista de compras generada  
-  When marca un ingrediente como disponible  
-  Then el ingrediente no aparece en la lista final  
+Given el usuario tiene una lista de compras generada  
+When marca un ingrediente como disponible  
+Then el ingrediente no aparece en la lista final  
 
 Scenario: Intento de marcar ingrediente inexistente  
-  Given el ingrediente no pertenece a la lista  
-  When intenta marcarlo  
-  Then el sistema bloquea la acción  
+Given el ingrediente no pertenece a la lista  
+When intenta marcarlo  
+Then el sistema bloquea la acción  
 
 ---
 
@@ -79,9 +79,9 @@ Como usuario consumidor, quiero agrupar los ingredientes por categoría (lácteo
 Feature: Agrupar ingredientes por categoría
 
 Scenario: Agrupación correcta  
-  Given el usuario tiene una lista de compras  
-  When solicita agrupar por categoría  
-  Then los ingredientes se muestran organizados por tipo  
+Given el usuario tiene una lista de compras  
+When solicita agrupar por categoría  
+Then los ingredientes se muestran organizados por tipo  
 
 ---
 
@@ -101,9 +101,9 @@ Como usuario, quiero subir una foto principal para cada receta que se muestre co
 Feature: Subir foto principal
 
 Scenario: Subida exitosa  
-  Given el usuario es creador de la receta  
-  When sube una foto principal válida  
-  Then la imagen se guarda como portada  
+Given el usuario es creador de la receta  
+When sube una foto principal válida  
+Then la imagen se guarda como portada  
 
 ---
 
@@ -121,9 +121,9 @@ Como usuario, quiero añadir múltiples fotos del proceso de preparación para d
 Feature: Añadir fotos del proceso
 
 Scenario: Añadir múltiples fotos  
-  Given el usuario es creador de la receta  
-  When sube varias imágenes  
-  Then se almacenan correctamente asociadas a la receta  
+Given el usuario es creador de la receta  
+When sube varias imágenes  
+Then se almacenan correctamente asociadas a la receta  
 
 ---
 
@@ -141,9 +141,9 @@ Como usuario productor, quiero poder eliminar fotos que haya subido en una recet
 Feature: Eliminar fotos
 
 Scenario: Eliminación exitosa  
-  Given el usuario es creador de la receta  
-  When elimina una foto asociada  
-  Then la imagen se elimina correctamente  
+Given el usuario es creador de la receta  
+When elimina una foto asociada  
+Then la imagen se elimina correctamente  
 
 ---
 
@@ -161,9 +161,9 @@ Como usuario consumidor, quiero poder ver las fotos que se han publicado y anexa
 Feature: Visualizar fotos de receta
 
 Scenario: Visualización correcta  
-  Given la receta tiene fotos asociadas  
-  When el usuario accede a la receta  
-  Then se muestran las imágenes correctamente  
+Given la receta tiene fotos asociadas  
+When el usuario accede a la receta  
+Then se muestran las imágenes correctamente  
 
 ---
 
@@ -182,14 +182,14 @@ Como usuario consumidor, quiero calificar recetas con estrellas (1-5) después d
 Feature: Calificar receta
 
 Scenario: Calificación válida  
-  Given el usuario ha preparado la receta  
-  When asigna una calificación válida  
-  Then la calificación se guarda correctamente  
+Given el usuario ha preparado la receta  
+When asigna una calificación válida  
+Then la calificación se guarda correctamente  
 
 Scenario: Calificación fuera de rango  
-  Given el usuario ingresa una calificación menor a 1 o mayor a 5  
-  When intenta enviarla  
-  Then el sistema muestra un mensaje de error  
+Given el usuario ingresa una calificación menor a 1 o mayor a 5  
+When intenta enviarla  
+Then el sistema muestra un mensaje de error  
 
 ---
 
@@ -207,14 +207,14 @@ Como usuario consumidor, quiero marcar recetas como favoritas para tener acceso 
 Feature: Marcar receta como favorita
 
 Scenario: Marcado exitoso  
-  Given la receta existe  
-  When el usuario la marca como favorita  
-  Then queda guardada en su lista de favoritos  
+Given la receta existe  
+When el usuario la marca como favorita  
+Then queda guardada en su lista de favoritos  
 
 Scenario: Desmarcar favorita  
-  Given la receta está marcada como favorita  
-  When el usuario la desmarca  
-  Then se elimina de su lista de favoritos  
+Given la receta está marcada como favorita  
+When el usuario la desmarca  
+Then se elimina de su lista de favoritos  
 
 ---
 
@@ -232,23 +232,22 @@ Como usuario consumidor, quiero añadir comentarios a una receta para que otros 
 Feature: Comentar receta
 
 Scenario: Comentario exitoso  
-  Given la receta existe  
-  When el usuario escribe un comentario válido  
-  Then el comentario se guarda correctamente  
+Given la receta existe  
+When el usuario escribe un comentario válido  
+Then el comentario se guarda correctamente  
 
 Scenario: Comentario vacío  
-  Given el usuario no escribe texto  
-  When intenta enviar el comentario  
-  Then el sistema muestra un mensaje de error  
+Given el usuario no escribe texto  
+When intenta enviar el comentario  
+Then el sistema muestra un mensaje de error  
+
+---
 
 ## Funcionalidad CRUD en HU. 11; HU. 12; HU. 13; HU. 14.
 
 ## HU. 11. Miguel Roa 
 
-Como usuario productor de recetas, quiero poder crear una
-nueva receta ingresando nombre, ingredientes, pasos de
-preparación y tiempo de cocción, para publicar mis recetas y
-que otras personas puedan conocerlas.
+Como usuario productor de recetas, quiero poder crear una nueva receta ingresando nombre, ingredientes, pasos de preparación y tiempo de cocción, para publicar mis recetas y que otras personas puedan conocerlas.
 
 ### Criterios de Aceptación
 
@@ -261,31 +260,30 @@ que otras personas puedan conocerlas.
 
 Feature: Crear receta
 
-Scenario: Creación exitosa de receta
-  Given el usuario está autenticado
-  When ingresa nombre válido, al menos un ingrediente, pasos y tiempo de cocción positivo
-  Then la receta se guarda correctamente
-  And queda asociada al usuario creador
-  And se muestra un mensaje de confirmación
+Scenario: Creación exitosa de receta  
+Given el usuario está autenticado  
+When ingresa nombre válido, al menos un ingrediente, pasos y tiempo de cocción positivo  
+Then la receta se guarda correctamente  
+And queda asociada al usuario creador  
+And se muestra un mensaje de confirmación  
 
-Scenario: Campos obligatorios vacíos
-  Given el usuario está en el formulario de creación
-  When intenta guardar la receta con campos vacíos
-  Then el sistema muestra un mensaje de error
-  And la receta no se guarda
+Scenario: Campos obligatorios vacíos  
+Given el usuario está en el formulario de creación  
+When intenta guardar la receta con campos vacíos  
+Then el sistema muestra un mensaje de error  
+And la receta no se guarda  
 
-Scenario: Tiempo de cocción inválido
-  Given el usuario está creando una receta
-  When ingresa un tiempo negativo o no numérico
-  Then el sistema muestra un mensaje de error
-  And no permite guardar la receta
+Scenario: Tiempo de cocción inválido  
+Given el usuario está creando una receta  
+When ingresa un tiempo negativo o no numérico  
+Then el sistema muestra un mensaje de error  
+And no permite guardar la receta  
+
+---
 
 ## HU. 12. Miguel Roa 
 
-Como usuario productor de recetas, quiero poder editar recetas
-existentes que yo haya publicado previamente para corregir
-errores o actualizar ingredientes y procedimientos.
-
+Como usuario productor de recetas, quiero poder editar recetas existentes que yo haya publicado previamente para corregir errores o actualizar ingredientes y procedimientos.
 
 ### Criterios de Aceptación
 
@@ -297,31 +295,29 @@ errores o actualizar ingredientes y procedimientos.
 
 Feature: Editar receta
 
-Scenario: Edición exitosa
-  Given el usuario es el creador de la receta
-  When modifica los datos con información válida
-  Then los cambios se actualizan en la base de datos
-  And se muestra un mensaje de confirmación
+Scenario: Edición exitosa  
+Given el usuario es el creador de la receta  
+When modifica los datos con información válida  
+Then los cambios se actualizan en la base de datos  
+And se muestra un mensaje de confirmación  
 
-Scenario: Usuario no autorizado
-  Given el usuario no es el creador de la receta
-  When intenta editarla
-  Then el sistema bloquea la acción
-  And muestra mensaje de acceso denegado
+Scenario: Usuario no autorizado  
+Given el usuario no es el creador de la receta  
+When intenta editarla  
+Then el sistema bloquea la acción  
+And muestra mensaje de acceso denegado  
 
-Scenario: Eliminación total de ingredientes
-  Given el usuario está editando su receta
-  When elimina todos los ingredientes
-  Then el sistema muestra un mensaje de error
-  And no permite guardar los cambios
+Scenario: Eliminación total de ingredientes  
+Given el usuario está editando su receta  
+When elimina todos los ingredientes  
+Then el sistema muestra un mensaje de error  
+And no permite guardar los cambios  
 
+---
 
 ## HU. 13. Miguel Roa 
 
-Como usuario productor de recetas, quiero poder eliminar
-recetas que yo haya publicado y ya no me interesan para
-mantener únicamente las pertinentes para el público.
-
+Como usuario productor de recetas, quiero poder eliminar recetas que yo haya publicado y ya no me interesan para mantener únicamente las pertinentes para el público.
 
 ### Criterios de Aceptación
 
@@ -333,29 +329,27 @@ mantener únicamente las pertinentes para el público.
 
 Feature: Eliminar receta
 
-Scenario: Eliminación confirmada
-  Given el usuario es el creador de la receta
-  When selecciona eliminar y confirma la acción
-  Then la receta se elimina del sistema
-  And deja de aparecer en los listados
+Scenario: Eliminación confirmada  
+Given el usuario es el creador de la receta  
+When selecciona eliminar y confirma la acción  
+Then la receta se elimina del sistema  
+And deja de aparecer en los listados  
 
-Scenario: Cancelación de eliminación
-  Given el usuario selecciona eliminar
-  When cancela la confirmación
-  Then la receta permanece en el sistema
+Scenario: Cancelación de eliminación  
+Given el usuario selecciona eliminar  
+When cancela la confirmación  
+Then la receta permanece en el sistema  
 
-Scenario: Usuario no autorizado
-  Given el usuario no es el creador
-  When intenta eliminar la receta
-  Then el sistema bloquea la acción
+Scenario: Usuario no autorizado  
+Given el usuario no es el creador  
+When intenta eliminar la receta  
+Then el sistema bloquea la acción  
 
+---
 
 ## HU. 14. Miguel Roa 
 
-Como usuario productor de recetas, quiero poder listar todas
-las recetas que he publicado, para saber qué recetas me faltan
-por subir.
-
+Como usuario productor de recetas, quiero poder listar todas las recetas que he publicado, para saber qué recetas me faltan por subir.
 
 ### Criterios de Aceptación
 
@@ -366,26 +360,24 @@ por subir.
 
 Feature: Listar recetas propias
 
-Scenario: Listado correcto
-  Given el usuario está autenticado
-  When accede a su sección de recetas
-  Then se muestran únicamente sus recetas existentes
-  And están ordenadas por fecha descendente
+Scenario: Listado correcto  
+Given el usuario está autenticado  
+When accede a su sección de recetas  
+Then se muestran únicamente sus recetas existentes  
+And están ordenadas por fecha descendente  
 
-Scenario: Usuario sin recetas
-  Given el usuario no ha creado recetas
-  When accede al listado
-  Then el sistema muestra un mensaje indicando que no tiene recetas
+Scenario: Usuario sin recetas  
+Given el usuario no ha creado recetas  
+When accede al listado  
+Then el sistema muestra un mensaje indicando que no tiene recetas  
 
+---
 
 ## Funcionalidad para filtrar por rango calórico
 
 ## HU. 15. Miguel Roa 
 
-Como usuario consumidor, quiero filtrar recetas por rango
-calórico o contenido proteico para encontrar opciones que se
-ajusten a mi dieta.
-
+Como usuario consumidor, quiero filtrar recetas por rango calórico o contenido proteico para encontrar opciones que se ajusten a mi dieta.
 
 ### Criterios de Aceptación
 
@@ -396,61 +388,56 @@ ajusten a mi dieta.
 
 Feature: Filtrar recetas por rango calórico o proteico
 
-Scenario: Filtro válido
-  Given el usuario define un rango mínimo y máximo válido
-  When aplica el filtro
-  Then se muestran únicamente recetas dentro del rango
+Scenario: Filtro válido  
+Given el usuario define un rango mínimo y máximo válido  
+When aplica el filtro  
+Then se muestran únicamente recetas dentro del rango  
 
-Scenario: Rango inválido
-  Given el usuario ingresa un mínimo mayor al máximo
-  When aplica el filtro
-  Then el sistema muestra un mensaje de error
+Scenario: Rango inválido  
+Given el usuario ingresa un mínimo mayor al máximo  
+When aplica el filtro  
+Then el sistema muestra un mensaje de error  
 
-Scenario: Sin resultados
-  Given no existen recetas dentro del rango definido
-  When aplica el filtro
-  Then el sistema muestra un mensaje informativo
+Scenario: Sin resultados  
+Given no existen recetas dentro del rango definido  
+When aplica el filtro  
+Then el sistema muestra un mensaje informativo  
 
+---
 
 ## Funcionalidad para consultar historial de recetas
 
 ## HU. 16. Miguel Roa 
 
-Como usuario consumidor, quiero poder consultar el historial
-de recetas que he preparado para poder volver a preparar una
-receta que haya hecho en el pasado.
-
-
+Como usuario consumidor, quiero poder consultar el historial de recetas que he preparado para poder volver a preparar una receta que haya hecho en el pasado.
 
 ### Criterios de Aceptación
 
 | Nº | Criterio |
 |----|----------|
 | 1  | Se debe mostrar en una lista las recetas que dicho usuario haya preparado con anterioridad. |
-| 2  | únicamente se deben mostrar las recetas que aún sigan existiendo. |
+| 2  | Únicamente se deben mostrar las recetas que aún sigan existiendo. |
 
 Feature: Consultar historial de recetas
 
-Scenario: Consulta exitosa
-  Given el usuario ha preparado recetas previamente
-  When accede al historial
-  Then se muestran únicamente recetas existentes
-  And se muestra la fecha de preparación
+Scenario: Consulta exitosa  
+Given el usuario ha preparado recetas previamente  
+When accede al historial  
+Then se muestran únicamente recetas existentes  
+And se muestra la fecha de preparación  
 
-Scenario: Sin historial
-  Given el usuario no ha preparado recetas
-  When accede al historial
-  Then el sistema muestra un mensaje indicando que no hay registros
+Scenario: Sin historial  
+Given el usuario no ha preparado recetas  
+When accede al historial  
+Then el sistema muestra un mensaje indicando que no hay registros  
 
+---
 
 ## Funcionalidad para creación y autenticación de un perfil
 
 ## HU. 17. Miguel Roa 
 
-Como usuario, quiero poder crear un perfil en la aplicación para
-poder tener acceso a la publicación de recetas, reseñas y
-comentarios.
-
+Como usuario, quiero poder crear un perfil en la aplicación para poder tener acceso a la publicación de recetas, reseñas y comentarios.
 
 ### Criterios de Aceptación
 
@@ -458,33 +445,31 @@ comentarios.
 |----|----------|
 | 1  | El nombre de usuario que se digite no puede haber sido escogido previamente por otro usuario. |
 | 2  | Al momento de digitar la contraseña, debe tener una longitud mínima de 8 caracteres. |
-| 3  | Al momento de digitar la contraseña, esta se debe mostrar de forma incógnita *, y en caso de querer ver la contraseña debe haber un botón que quite el incógnito de dicha contraseña a visible |
+| 3  | Al momento de digitar la contraseña, esta se debe mostrar de forma incógnita *, y en caso de querer ver la contraseña debe haber un botón que quite el incógnito de dicha contraseña a visible. |
 
 Feature: Registro de usuario
 
-Scenario: Registro exitoso
-  Given el usuario ingresa un nombre único y contraseña válida
-  When envía el formulario
-  Then el sistema crea el perfil correctamente
-  And muestra mensaje de confirmación
+Scenario: Registro exitoso  
+Given el usuario ingresa un nombre único y contraseña válida  
+When envía el formulario  
+Then el sistema crea el perfil correctamente  
+And muestra mensaje de confirmación  
 
-Scenario: Nombre duplicado
-  Given el nombre de usuario ya existe
-  When intenta registrarse
-  Then el sistema muestra un mensaje de error
+Scenario: Nombre duplicado  
+Given el nombre de usuario ya existe  
+When intenta registrarse  
+Then el sistema muestra un mensaje de error  
 
-Scenario: Contraseña inválida
-  Given la contraseña tiene menos de 8 caracteres
-  When intenta registrarse
-  Then el sistema muestra un mensaje de error
+Scenario: Contraseña inválida  
+Given la contraseña tiene menos de 8 caracteres  
+When intenta registrarse  
+Then el sistema muestra un mensaje de error  
 
+---
 
 ## HU. 18. Miguel Roa 
 
-Como usuario, quiero poder registrarme a mi perfil creado en la
-aplicación para poder acceder a todas mis recetas y acciones
-hechas previamente en el sitio sin que se pierda nada
-
+Como usuario, quiero poder registrarme a mi perfil creado en la aplicación para poder acceder a todas mis recetas y acciones hechas previamente en el sitio sin que se pierda nada.
 
 ### Criterios de Aceptación
 
@@ -494,31 +479,28 @@ hechas previamente en el sitio sin que se pierda nada
 
 Feature: Inicio de sesión
 
-Scenario: Inicio de sesión exitoso
-  Given el usuario ingresa credenciales correctas
-  When inicia sesión
-  Then el sistema permite acceso al panel principal
+Scenario: Inicio de sesión exitoso  
+Given el usuario ingresa credenciales correctas  
+When inicia sesión  
+Then el sistema permite acceso al panel principal  
 
-Scenario: Contraseña incorrecta
-  Given el usuario ingresa contraseña incorrecta
-  When intenta iniciar sesión
-  Then el sistema muestra un mensaje de error
+Scenario: Contraseña incorrecta  
+Given el usuario ingresa contraseña incorrecta  
+When intenta iniciar sesión  
+Then el sistema muestra un mensaje de error  
 
-Scenario: Demasiados intentos fallidos
-  Given el usuario falla 5 intentos consecutivos
-  When intenta iniciar sesión nuevamente
-  Then la cuenta se bloquea temporalmente
+Scenario: Demasiados intentos fallidos  
+Given el usuario falla 5 intentos consecutivos  
+When intenta iniciar sesión nuevamente  
+Then la cuenta se bloquea temporalmente  
 
+---
 
-## Funcionalidad CRUD en HU. 19; HU. 20; HU. 21; HU. 22:
+## Funcionalidad CRUD en HU. 19; HU. 20; HU. 21; HU. 22.
 
 ## HU. 19. David Forero
 
-Como usuario, quiero crear etiquetas sobre categorías de
-alimentos para poder asociar cada receta que yo haga con una
-de estas etiquetas.
-
-
+Como usuario, quiero crear etiquetas sobre categorías de alimentos para poder asociar cada receta que yo haga con una de estas etiquetas.
 
 ### Criterios de Aceptación
 
@@ -528,23 +510,21 @@ de estas etiquetas.
 
 Feature: Crear etiquetas
 
-Scenario: Creación exitosa
-  Given el usuario ingresa un nombre válido sin números
-  When crea la etiqueta
-  Then la etiqueta se guarda correctamente
+Scenario: Creación exitosa  
+Given el usuario ingresa un nombre válido sin números  
+When crea la etiqueta  
+Then la etiqueta se guarda correctamente  
 
-Scenario: Nombre inválido
-  Given el nombre contiene números o está vacío
-  When intenta crear la etiqueta
-  Then el sistema muestra un mensaje de error
+Scenario: Nombre inválido  
+Given el nombre contiene números o está vacío  
+When intenta crear la etiqueta  
+Then el sistema muestra un mensaje de error  
 
+---
 
 ## HU. 20. David Forero
 
-Como usuario, quiero ver todas las recetas de una etiqueta
-específica para encontrar opciones que cumplan ciertos
-requisitos dietéticos.
-
+Como usuario, quiero ver todas las recetas de una etiqueta específica para encontrar opciones que cumplan ciertos requisitos dietéticos.
 
 ### Criterios de Aceptación
 
@@ -554,52 +534,45 @@ requisitos dietéticos.
 
 Feature: Ver recetas por etiqueta
 
-Scenario: Consulta válida
-  Given existen recetas asociadas a la etiqueta
-  When el usuario selecciona la etiqueta
-  Then se muestran únicamente recetas existentes asociadas
+Scenario: Consulta válida  
+Given existen recetas asociadas a la etiqueta  
+When el usuario selecciona la etiqueta  
+Then se muestran únicamente recetas existentes asociadas  
 
-Scenario: Sin recetas asociadas
-  Given no existen recetas con esa etiqueta
-  When se consulta
-  Then el sistema muestra un mensaje informativo
+Scenario: Sin recetas asociadas  
+Given no existen recetas con esa etiqueta  
+When se consulta  
+Then el sistema muestra un mensaje informativo  
 
+---
 
 ## HU. 21. David Forero
 
-Como usuario productor, quiero poder añadir etiquetas
-existentes a una receta creada por mi y que los cambios se vean
-reflejados en la base de datos para que los demás puedan acceder a mis recetas de una manera más personalizada.
-
-
+Como usuario productor, quiero poder añadir etiquetas existentes a una receta creada por mí y que los cambios se vean reflejados en la base de datos para que los demás puedan acceder a mis recetas de una manera más personalizada.
 
 ### Criterios de Aceptación
 
 | Nº | Criterio |
 |----|----------|
-| 1  | Solo se puden añadir etiquetas a recetas existentes que hayan sido creadas por dicho usuario creador. |
+| 1  | Solo se pueden añadir etiquetas a recetas existentes que hayan sido creadas por dicho usuario creador. |
 
 Feature: Añadir etiquetas a receta
 
-Scenario: Asociación exitosa
-  Given la receta pertenece al usuario
-  When añade una etiqueta existente
-  Then la asociación se guarda correctamente
+Scenario: Asociación exitosa  
+Given la receta pertenece al usuario  
+When añade una etiqueta existente  
+Then la asociación se guarda correctamente  
 
-Scenario: Etiqueta duplicada
-  Given la receta ya tiene la etiqueta
-  When intenta añadirla nuevamente
-  Then el sistema bloquea la acción
+Scenario: Etiqueta duplicada  
+Given la receta ya tiene la etiqueta  
+When intenta añadirla nuevamente  
+Then el sistema bloquea la acción  
 
+---
 
 ## HU. 22. David Forero
 
-Como usuario productor, quiero poder eliminar etiquetas
-existentes a una receta creada por mi y que los cambios se vean
-reflejados en la base de datos para que los demás puedan acceder a mis recetas de una manera más personalizada.
-
-
-
+Como usuario productor, quiero poder eliminar etiquetas existentes a una receta creada por mí y que los cambios se vean reflejados en la base de datos para que los demás puedan acceder a mis recetas de una manera más personalizada.
 
 ### Criterios de Aceptación
 
@@ -609,20 +582,18 @@ reflejados en la base de datos para que los demás puedan acceder a mis recetas 
 
 Feature: Eliminar etiquetas de receta
 
-Scenario: Eliminación exitosa
-  Given la receta pertenece al usuario
-  When elimina una etiqueta asociada
-  Then la asociación se elimina correctamente
+Scenario: Eliminación exitosa  
+Given la receta pertenece al usuario  
+When elimina una etiqueta asociada  
+Then la asociación se elimina correctamente  
 
+---
 
 ## Funcionalidad para Asistente de cocina conversacional (Chatbot)
 
 ## HU. 23. David Forero
 
-Como usuario consumidor, quiero preguntarle al asistente IA
-cómo sustituir un ingrediente que no tengo para adaptar
-recetas según lo que yo tenga disponible.
-
+Como usuario consumidor, quiero preguntarle al asistente IA cómo sustituir un ingrediente que no tengo para adaptar recetas según lo que yo tenga disponible.
 
 ### Criterios de Aceptación
 
@@ -634,19 +605,17 @@ recetas según lo que yo tenga disponible.
 
 Feature: Sustitución de ingredientes con IA
 
-Scenario: Sustitución válida
-  Given el usuario pregunta por el reemplazo de un ingrediente
-  When la IA responde
-  Then sugiere un ingrediente coherente
-  And relacionado con cocina
+Scenario: Sustitución válida  
+Given el usuario pregunta por el reemplazo de un ingrediente  
+When la IA responde  
+Then sugiere un ingrediente coherente  
+And relacionado con cocina  
 
+---
 
 ## HU. 24. David Forero
 
-Como usuario consumidor, quiero pedirle al asistente que me
-explique términos culinarios que no entiendo para poder seguir
-la receta dada de forma correcta y precisa.
-
+Como usuario consumidor, quiero pedirle al asistente que me explique términos culinarios que no entiendo para poder seguir la receta dada de forma correcta y precisa.
 
 ### Criterios de Aceptación
 
@@ -657,21 +626,19 @@ la receta dada de forma correcta y precisa.
 
 Feature: Explicación de términos culinarios
 
-Scenario: Definición válida
-  Given el usuario consulta un término culinario
-  When la IA responde
-  Then proporciona una definición clara
-  And relacionada con cocina
+Scenario: Definición válida  
+Given el usuario consulta un término culinario  
+When la IA responde  
+Then proporciona una definición clara  
+And relacionada con cocina  
 
+---
 
 ## Funcionalidad para listar recetas mejor valoradas
 
 ## HU. 25. David Forero
 
-Como usuario consumidor, quiero ver un listado de mis recetas
-mejor valoradas para decidir qué cocinar cuando recibo
-invitados.
-
+Como usuario consumidor, quiero ver un listado de mis recetas mejor valoradas para decidir qué cocinar cuando recibo invitados.
 
 ### Criterios de Aceptación
 
@@ -682,9 +649,8 @@ invitados.
 
 Feature: Listar recetas mejor valoradas
 
-Scenario: Listado correcto
-  Given existen recetas con valoraciones
-  When el usuario consulta el listado
-  Then se muestran ordenadas de mayor a menor calificación
-  And solo recetas existentes
-
+Scenario: Listado correcto  
+Given existen recetas con valoraciones  
+When el usuario consulta el listado  
+Then se muestran ordenadas de mayor a menor calificación  
+And solo recetas existentes  
