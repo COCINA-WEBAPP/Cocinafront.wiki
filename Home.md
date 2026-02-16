@@ -8,6 +8,89 @@
 
 ---
 
+
+# Motivación
+
+La principal motivación de esta página web es permitirle a las personas que no saben cocinar, aprender (o aquellas personas que tienen un campo limitado de repetorio culinario, expandirlo). Esta motivación se debe a una problemática encontrada que se menciona en la siguiente sección.
+
+## Problema identificado:
+
+
+Según estudios de Public Health, aproximadamente el 30-40% de los jóvenes adultos no saben
+cocinar más allá de preparaciones básicas, y esta tendencia se agrava en las nuevas
+generaciones que optan por aplicaciones de delivery. Sin embargo, el verdadero problema no
+es solo la falta de conocimiento culinario, sino tres barreras críticas que impiden que las
+personas aprendan a cocinar: brecha de conocimiento, información dispersa y falta de
+personalización.
+
+
+En cuanto a la brecha de conocimiento, se hace referencia a que las recetas tradicionales
+asumen conocimientos previos que los principiantes no tienen (¿qué es "sofreír"?, ¿con qué
+sustituyo un ingrediente si no lo tengo?). Asimismo, muchas veces las recetas se encuentran
+dispersas por todo internet.
+
+
+Finalmente, en cuanto a la falta de personalización se hace referencia a que las recetas estándar
+no se adaptan a restricciones dietéticas, ingredientes disponibles o nivel de habilidad del
+usuario, lo que dificulta su aplicación práctica.
+
+
+Esta situación genera consecuencias económicas y de salud, haciendo que la gente no aprenda
+nuevas recetas y haya un mayor gasto en Delivery (hasta 40% más costoso que cocinar),
+alimentación menos saludable, y pérdida de una habilidad vital para la autonomía personal.
+
+
+## Propuesta de valor
+
+
+Nuestra aplicación es un ecosistema completo de consulta y aprendizaje culinario que resuelve
+las tres barreras mencionadas. Puntualmente, se trata de una plataforma que unifica todo en
+uno, centralizando todo el proceso culinario en una sola aplicación, ofreciendo funcionalidades
+tales como:
+
+
+- Repositorio de recetas con fotos paso a paso
+- Generación automática de listas de compras optimizadas por categorías
+- Sistema de valoraciones y favoritos para identificar las mejores recetas
+- Historial de preparaciones para seguimiento personal
+
+
+Adicionalmente, el sistema permite un aprendizaje bidireccional, pues usuarios
+experimentados se pueden conectar con principiantes por medio de publicaciones de recetas y
+comentarios. De esta manera, nuestro sitio web transforma usuarios dependientes de delivery
+en cocineros autónomos, reduciendo gasto alimentario en 30-40%, mejorando nutrición y
+desarrollando una habilidad vital.
+
+---
+
+# Propósitos generales y específicos de la aplicación web
+
+General: Permitirle a cualquier persona que aprenda nuevas recetas, y se sienta guiada en este camino.
+
+Específicos:
+
+- Cocineros expertos puedan publicar sus recetas que ya saben para que personas que no saben puedan aprender de estos.
+- Que las personas de la aplicación puedan retroalimentar los platos que observen entre ellos de manera mutua.
+- Expandir el repertorio de recetas.
+- Aprender sobre términos culinarios.
+- Adquirir independencia de las aplicaciones de Delivery.
+
+---
+
+# MockUp página principal:
+
+<img width="996" height="581" alt="image" src="https://github.com/user-attachments/assets/8345f18f-3543-4a39-94b5-ca51e5d6cf6e" />
+
+---
+
+Prototipo Figma Navegable:
+
+https://www.figma.com/make/Z1Tnzp4d2ssDmPSfVmjzgO/Receta-y-lista-de-compras?t=ow2qOVqwSGZ7bcYN-1
+
+O descargable:
+
+
+
 # Historias de Usuario detalladas:
 
 ---
