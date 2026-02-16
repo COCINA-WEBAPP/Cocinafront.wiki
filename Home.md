@@ -77,6 +77,42 @@ Específicos:
 
 ---
 
+# Funcionalidades internacionales:
+
+Para satisfacer con esta entrega, se incluyó un botón para escoger el idioma:
+
+<img width="254" height="52" alt="image" src="https://github.com/user-attachments/assets/755cc759-2809-4560-aaf3-be18dcac8643" />
+
+Las funcionalidades internacionales son:
+
+- Funcionalidad CRUD de crear recetas.
+
+<img width="773" height="519" alt="image" src="https://github.com/user-attachments/assets/63e38bb0-c8da-41ed-9f28-69a11b850866" />
+
+<img width="767" height="521" alt="image" src="https://github.com/user-attachments/assets/0a00444b-5d97-45ab-ada0-7652378cdc5b" />
+
+
+- Funcionalidad de ingresar/registrarse:
+<img width="472" height="358" alt="image" src="https://github.com/user-attachments/assets/fd01168a-8fd7-454e-8e23-ec909b513cef" />
+<img width="474" height="351" alt="image" src="https://github.com/user-attachments/assets/e88dbd26-032e-4b3e-8a0a-06dc9b4c686b" />
+
+- Funcionalidad listar mis mejores recetas:
+
+<img width="905" height="165" alt="image" src="https://github.com/user-attachments/assets/e0e9a782-4c13-4e69-859d-5a127f035d07" />
+<img width="883" height="162" alt="image" src="https://github.com/user-attachments/assets/c5573f14-6ee8-444a-90d4-27828a585759" />
+
+- Funcionalidad historial:
+
+<img width="448" height="464" alt="image" src="https://github.com/user-attachments/assets/e48bba19-07b1-4036-8ddc-548776176351" />
+<img width="462" height="482" alt="image" src="https://github.com/user-attachments/assets/2965aac3-4908-49bd-b114-a01edb91f79d" />
+
+- Funcionalidad Chatbot.
+- Funcionalidad agregar a favoritos.
+- Funcionalidad agregar igredientes de forma automática.
+
+
+---
+
 # MockUp página principal:
 
 <img width="996" height="581" alt="image" src="https://github.com/user-attachments/assets/8345f18f-3543-4a39-94b5-ca51e5d6cf6e" />
@@ -645,6 +681,8 @@ Opción para iniciar sesión o registrarse:
 
 <img width="479" height="398" alt="image" src="https://github.com/user-attachments/assets/06447473-38aa-4d58-ad7b-e38292a113c8" />
 
+<img width="457" height="563" alt="image" src="https://github.com/user-attachments/assets/c38eb12c-e1a9-4c79-b0b7-b2e2f45072d5" />
+
 
 ---
 
@@ -678,6 +716,9 @@ Then la cuenta se bloquea temporalmente
 Una vez registrado:
 
 <img width="892" height="194" alt="image" src="https://github.com/user-attachments/assets/914c4ca7-e9ba-4048-9608-11a315e57314" />
+
+<img width="455" height="465" alt="image" src="https://github.com/user-attachments/assets/3f732450-dd76-4187-9c7a-56c6fd843886" />
+
 
 
 ---
