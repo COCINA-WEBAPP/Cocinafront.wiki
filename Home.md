@@ -39,6 +39,17 @@ Scenario: Receta inexistente
   When intenta generar la lista  
   Then el sistema muestra un mensaje de error  
 
+Ejemplo en ejecución:
+
+Al darle a comprar:
+
+<img width="1000" height="477" alt="image" src="https://github.com/user-attachments/assets/acb1add2-2d8b-41cb-b090-d405642b5f0f" />
+
+Se añaden los ingredientes:
+
+<img width="704" height="493" alt="image" src="https://github.com/user-attachments/assets/ffe9b451-e450-41ad-b5fb-10f7503bd3fa" />
+
+
 ---
 
 ## HU. 2. Tomas Hernández  
@@ -65,6 +76,11 @@ Scenario: Intento de marcar ingrediente inexistente
   When intenta marcarlo  
   Then el sistema bloquea la acción  
 
+Para los ingredientes, se incluye la opción de 'ya tengo':
+
+<img width="704" height="493" alt="image" src="https://github.com/user-attachments/assets/449e716b-95b5-421f-9d00-1deba556e021" />
+
+
 ---
 
 ## HU. 3. Tomas Hernández  
@@ -84,6 +100,11 @@ Scenario: Agrupación correcta
   Given el usuario tiene una lista de compras  
   When solicita agrupar por categoría  
   Then los ingredientes se muestran organizados por tipo  
+
+Los ingredientes vienen ya categorizados:
+
+<img width="704" height="493" alt="image" src="https://github.com/user-attachments/assets/c8cdf310-6e83-4ff3-a104-64ea63ea90c4" />
+
 
 ---
 
@@ -107,6 +128,15 @@ Scenario: Subida exitosa
   When sube una foto principal válida  
   Then la imagen se guarda como portada  
 
+Al momento de crear una receta, se puede subir foto principal:
+
+<img width="392" height="329" alt="image" src="https://github.com/user-attachments/assets/1e3ce8fd-3628-418b-84e0-20622ae8a7cf" />
+
+Y esta aparece en la portada:
+
+<img width="483" height="378" alt="image" src="https://github.com/user-attachments/assets/48e78dbd-6f73-4843-b9dc-b302271cdc2d" />
+
+
 ---
 
 ## HU. 5. Zair Montoya  
@@ -127,6 +157,11 @@ Scenario: Añadir múltiples fotos
   When sube varias imágenes  
   Then se almacenan correctamente asociadas a la receta  
 
+Al ir creando y/o modificando una receta:
+
+<img width="841" height="134" alt="image" src="https://github.com/user-attachments/assets/cb7e8643-d6b3-40dd-9557-f47885b5dc1a" />
+
+
 ---
 
 ## HU. 6. Zair Montoya  
@@ -146,6 +181,11 @@ Scenario: Eliminación exitosa
   Given el usuario es creador de la receta  
   When elimina una foto asociada  
   Then la imagen se elimina correctamente  
+
+Al intentar mirar una imagen de la receta, se puede eliminar:
+
+<img width="581" height="466" alt="image" src="https://github.com/user-attachments/assets/ea4b919f-c3e2-40d1-b331-0c4b74100ff8" />
+
 
 ---
 
@@ -168,6 +208,9 @@ Scenario: Visualización correcta
   Then se muestran las imágenes correctamente  
 
 ---
+
+<img width="997" height="565" alt="image" src="https://github.com/user-attachments/assets/ddc534b5-6340-4ed6-8826-fe8ce438cc32" />
+
 
 # Funcionalidad de Interacción Social
 
@@ -195,6 +238,9 @@ Scenario: Calificación fuera de rango
   When intenta enviarla  
   Then el sistema muestra un mensaje de error  
 
+<img width="982" height="193" alt="image" src="https://github.com/user-attachments/assets/f6519d0b-d67e-43e8-974a-52f465dbe489" />
+
+
 ---
 
 ## HU. 9. Zair Montoya  
@@ -220,6 +266,9 @@ Scenario: Desmarcar favorita
   When el usuario la desmarca  
   Then se elimina de su lista de favoritos  
 
+<img width="983" height="469" alt="image" src="https://github.com/user-attachments/assets/126f5826-9916-419b-bbc1-971cc1bf1631" />
+
+
 ---
 
 ## HU. 10. Zair Montoya  
@@ -244,6 +293,9 @@ Scenario: Comentario vacío
   Given el usuario no escribe texto  
   When intenta enviar el comentario  
   Then el sistema muestra un mensaje de error  
+
+<img width="978" height="185" alt="image" src="https://github.com/user-attachments/assets/8e6fa812-4f84-4256-9794-0bc8aab16c53" />
+
 
 ---
 
@@ -283,6 +335,18 @@ When ingresa un tiempo negativo o no numérico
 Then el sistema muestra un mensaje de error  
 And no permite guardar la receta  
 
+Opción para crear una receta:
+
+<img width="763" height="525" alt="image" src="https://github.com/user-attachments/assets/79cb97a7-9776-46b2-9bf5-d0648b48f0c4" />
+
+<img width="361" height="58" alt="image" src="https://github.com/user-attachments/assets/55b1c58b-07d7-488c-8976-ad465eb22284" />
+
+Con su correspondiente reflejo en la lista de recetas:
+
+<img width="487" height="368" alt="image" src="https://github.com/user-attachments/assets/861059df-ecb3-40bf-bfb8-b5cc3604cf56" />
+
+
+
 ---
 
 ## HU. 12. Miguel Roa 
@@ -317,6 +381,9 @@ When elimina todos los ingredientes
 Then el sistema muestra un mensaje de error  
 And no permite guardar los cambios  
 
+<img width="971" height="574" alt="image" src="https://github.com/user-attachments/assets/536fe536-c55e-46f1-9ecb-e8ba1f24c638" />
+
+
 ---
 
 ## HU. 13. Miguel Roa 
@@ -349,6 +416,13 @@ Given el usuario no es el creador
 When intenta eliminar la receta  
 Then el sistema bloquea la acción  
 
+Opción de eliminar:
+
+<img width="773" height="529" alt="image" src="https://github.com/user-attachments/assets/e15ea50e-c8e6-4dda-bc54-50507dbbf6d1" />
+
+<img width="356" height="54" alt="image" src="https://github.com/user-attachments/assets/a0e8a765-1c48-462a-8c89-969f3b29afcc" />
+
+
 ---
 
 ## HU. 14. Miguel Roa 
@@ -374,6 +448,11 @@ Scenario: Usuario sin recetas
 Given el usuario no ha creado recetas  
 When accede al listado  
 Then el sistema muestra un mensaje indicando que no tiene recetas  
+
+En el perfil del usuario se listan las recetas:
+
+<img width="994" height="584" alt="image" src="https://github.com/user-attachments/assets/63de6548-b113-45c0-9b71-a67b0bcb8bc7" />
+
 
 ---
 
@@ -407,6 +486,11 @@ Given no existen recetas dentro del rango definido
 When aplica el filtro  
 Then el sistema muestra un mensaje informativo  
 
+Filtro:
+
+<img width="962" height="151" alt="image" src="https://github.com/user-attachments/assets/a9e3d446-b824-45ea-94b0-9175b769278d" />
+
+
 ---
 
 # Funcionalidad para consultar historial de recetas
@@ -434,6 +518,11 @@ Scenario: Sin historial
 Given el usuario no ha preparado recetas  
 When accede al historial  
 Then el sistema muestra un mensaje indicando que no hay registros  
+
+Historial de recetas:
+
+<img width="678" height="522" alt="image" src="https://github.com/user-attachments/assets/08a7ed39-eda8-41d8-ac03-6a7fbabf77a8" />
+
 
 ---
 
