@@ -12,7 +12,7 @@
 
 ---
 
-## Funcionalidad para Lista de Compras
+# Funcionalidad para Lista de Compras
 
 ## HU. 1. Tomas Hernández  
 
