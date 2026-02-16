@@ -12,6 +12,8 @@
 
 ---
 
+## Funcionalidad para Lista de Compras
+
 ## HU. 1. Tomas Hernández  
 
 Como usuario consumidor, quiero generar automáticamente una lista de compras a partir de una receta elegida para saber exactamente qué comprar.
@@ -27,15 +29,15 @@ Como usuario consumidor, quiero generar automáticamente una lista de compras a 
 Feature: Generar lista de compras
 
 Scenario: Generación exitosa  
-Given el usuario selecciona una receta existente  
-When genera la lista de compras  
-Then el sistema crea una lista con los ingredientes de la receta  
-And no incluye duplicados  
+  Given el usuario selecciona una receta existente  
+  When genera la lista de compras  
+  Then el sistema crea una lista con los ingredientes de la receta  
+  And no incluye duplicados  
 
 Scenario: Receta inexistente  
-Given la receta no existe o fue eliminada  
-When intenta generar la lista  
-Then el sistema muestra un mensaje de error  
+  Given la receta no existe o fue eliminada  
+  When intenta generar la lista  
+  Then el sistema muestra un mensaje de error  
 
 ---
 
@@ -54,14 +56,14 @@ Como usuario consumidor, quiero marcar ingredientes como "ya tengo en casa" para
 Feature: Marcar ingredientes disponibles
 
 Scenario: Marcado exitoso  
-Given el usuario tiene una lista de compras generada  
-When marca un ingrediente como disponible  
-Then el ingrediente no aparece en la lista final  
+  Given el usuario tiene una lista de compras generada  
+  When marca un ingrediente como disponible  
+  Then el ingrediente no aparece en la lista final  
 
 Scenario: Intento de marcar ingrediente inexistente  
-Given el ingrediente no pertenece a la lista  
-When intenta marcarlo  
-Then el sistema bloquea la acción  
+  Given el ingrediente no pertenece a la lista  
+  When intenta marcarlo  
+  Then el sistema bloquea la acción  
 
 ---
 
@@ -79,13 +81,13 @@ Como usuario consumidor, quiero agrupar los ingredientes por categoría (lácteo
 Feature: Agrupar ingredientes por categoría
 
 Scenario: Agrupación correcta  
-Given el usuario tiene una lista de compras  
-When solicita agrupar por categoría  
-Then los ingredientes se muestran organizados por tipo  
+  Given el usuario tiene una lista de compras  
+  When solicita agrupar por categoría  
+  Then los ingredientes se muestran organizados por tipo  
 
 ---
 
-## Funcionalidad CRUD en HU. 4; HU. 5; HU. 6; HU. 7.
+# Funcionalidad para Gestión de Fotos
 
 ## HU. 4. Zair Montoya  
 
@@ -101,9 +103,9 @@ Como usuario, quiero subir una foto principal para cada receta que se muestre co
 Feature: Subir foto principal
 
 Scenario: Subida exitosa  
-Given el usuario es creador de la receta  
-When sube una foto principal válida  
-Then la imagen se guarda como portada  
+  Given el usuario es creador de la receta  
+  When sube una foto principal válida  
+  Then la imagen se guarda como portada  
 
 ---
 
@@ -121,9 +123,9 @@ Como usuario, quiero añadir múltiples fotos del proceso de preparación para d
 Feature: Añadir fotos del proceso
 
 Scenario: Añadir múltiples fotos  
-Given el usuario es creador de la receta  
-When sube varias imágenes  
-Then se almacenan correctamente asociadas a la receta  
+  Given el usuario es creador de la receta  
+  When sube varias imágenes  
+  Then se almacenan correctamente asociadas a la receta  
 
 ---
 
@@ -141,9 +143,9 @@ Como usuario productor, quiero poder eliminar fotos que haya subido en una recet
 Feature: Eliminar fotos
 
 Scenario: Eliminación exitosa  
-Given el usuario es creador de la receta  
-When elimina una foto asociada  
-Then la imagen se elimina correctamente  
+  Given el usuario es creador de la receta  
+  When elimina una foto asociada  
+  Then la imagen se elimina correctamente  
 
 ---
 
@@ -161,11 +163,13 @@ Como usuario consumidor, quiero poder ver las fotos que se han publicado y anexa
 Feature: Visualizar fotos de receta
 
 Scenario: Visualización correcta  
-Given la receta tiene fotos asociadas  
-When el usuario accede a la receta  
-Then se muestran las imágenes correctamente  
+  Given la receta tiene fotos asociadas  
+  When el usuario accede a la receta  
+  Then se muestran las imágenes correctamente  
 
 ---
+
+# Funcionalidad de Interacción Social
 
 ## HU. 8. Zair Montoya  
 
@@ -182,14 +186,14 @@ Como usuario consumidor, quiero calificar recetas con estrellas (1-5) después d
 Feature: Calificar receta
 
 Scenario: Calificación válida  
-Given el usuario ha preparado la receta  
-When asigna una calificación válida  
-Then la calificación se guarda correctamente  
+  Given el usuario ha preparado la receta  
+  When asigna una calificación válida  
+  Then la calificación se guarda correctamente  
 
 Scenario: Calificación fuera de rango  
-Given el usuario ingresa una calificación menor a 1 o mayor a 5  
-When intenta enviarla  
-Then el sistema muestra un mensaje de error  
+  Given el usuario ingresa una calificación menor a 1 o mayor a 5  
+  When intenta enviarla  
+  Then el sistema muestra un mensaje de error  
 
 ---
 
@@ -207,14 +211,14 @@ Como usuario consumidor, quiero marcar recetas como favoritas para tener acceso 
 Feature: Marcar receta como favorita
 
 Scenario: Marcado exitoso  
-Given la receta existe  
-When el usuario la marca como favorita  
-Then queda guardada en su lista de favoritos  
+  Given la receta existe  
+  When el usuario la marca como favorita  
+  Then queda guardada en su lista de favoritos  
 
 Scenario: Desmarcar favorita  
-Given la receta está marcada como favorita  
-When el usuario la desmarca  
-Then se elimina de su lista de favoritos  
+  Given la receta está marcada como favorita  
+  When el usuario la desmarca  
+  Then se elimina de su lista de favoritos  
 
 ---
 
@@ -232,14 +236,14 @@ Como usuario consumidor, quiero añadir comentarios a una receta para que otros 
 Feature: Comentar receta
 
 Scenario: Comentario exitoso  
-Given la receta existe  
-When el usuario escribe un comentario válido  
-Then el comentario se guarda correctamente  
+  Given la receta existe  
+  When el usuario escribe un comentario válido  
+  Then el comentario se guarda correctamente  
 
 Scenario: Comentario vacío  
-Given el usuario no escribe texto  
-When intenta enviar el comentario  
-Then el sistema muestra un mensaje de error  
+  Given el usuario no escribe texto  
+  When intenta enviar el comentario  
+  Then el sistema muestra un mensaje de error  
 
 ---
 
