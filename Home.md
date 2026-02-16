@@ -1,14 +1,247 @@
 # Bienvenidos a Cocinafront wiki!
 
 ## Integrantes:
-- David Elias Forero
-- Tomas Hernández
-- Zair Montoya
-- Miguel Roa
+- David Elias Forero  
+- Tomas Hernández  
+- Zair Montoya  
+- Miguel Roa  
+
+---
 
 # Historias de Usuario detalladas:
 
-## Funcionalidad CRUD en HU. 11; HU12; HU. 13; HU. 14.
+---
+
+## HU. 1. Tomas Hernández  
+
+Como usuario consumidor, quiero generar automáticamente una lista de compras a partir de una receta elegida para saber exactamente qué comprar.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | La lista debe generarse únicamente con los ingredientes de la receta seleccionada. |
+| 2  | No se deben incluir ingredientes duplicados en la lista. |
+| 3  | Solo se pueden generar listas de recetas existentes. |
+
+Feature: Generar lista de compras
+
+Scenario: Generación exitosa  
+  Given el usuario selecciona una receta existente  
+  When genera la lista de compras  
+  Then el sistema crea una lista con los ingredientes de la receta  
+  And no incluye duplicados  
+
+Scenario: Receta inexistente  
+  Given la receta no existe o fue eliminada  
+  When intenta generar la lista  
+  Then el sistema muestra un mensaje de error  
+
+---
+
+## HU. 2. Tomas Hernández  
+
+Como usuario consumidor, quiero marcar ingredientes como "ya tengo en casa" para que no aparezcan en mi lista de compras y no volverlos a comprar.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | El usuario debe poder marcar y desmarcar ingredientes. |
+| 2  | Los ingredientes marcados no deben aparecer en la lista final de compras. |
+| 3  | Solo se pueden marcar ingredientes que pertenezcan a la lista generada. |
+
+Feature: Marcar ingredientes disponibles
+
+Scenario: Marcado exitoso  
+  Given el usuario tiene una lista de compras generada  
+  When marca un ingrediente como disponible  
+  Then el ingrediente no aparece en la lista final  
+
+Scenario: Intento de marcar ingrediente inexistente  
+  Given el ingrediente no pertenece a la lista  
+  When intenta marcarlo  
+  Then el sistema bloquea la acción  
+
+---
+
+## HU. 3. Tomas Hernández  
+
+Como usuario consumidor, quiero agrupar los ingredientes por categoría (lácteos, carnes, verduras) para hacer más eficiente mi compra en el supermercado.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | Los ingredientes deben agruparse por categorías predefinidas. |
+| 2  | Solo se deben mostrar ingredientes existentes en la lista. |
+
+Feature: Agrupar ingredientes por categoría
+
+Scenario: Agrupación correcta  
+  Given el usuario tiene una lista de compras  
+  When solicita agrupar por categoría  
+  Then los ingredientes se muestran organizados por tipo  
+
+---
+
+## Funcionalidad CRUD en HU. 4; HU. 5; HU. 6; HU. 7.
+
+## HU. 4. Zair Montoya  
+
+Como usuario, quiero subir una foto principal para cada receta que se muestre como portada en los listados.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | Solo se puede asignar una foto principal por receta. |
+| 2  | La receta debe existir para poder subir una foto. |
+
+Feature: Subir foto principal
+
+Scenario: Subida exitosa  
+  Given el usuario es creador de la receta  
+  When sube una foto principal válida  
+  Then la imagen se guarda como portada  
+
+---
+
+## HU. 5. Zair Montoya  
+
+Como usuario, quiero añadir múltiples fotos del proceso de preparación para documentar los pasos importantes.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | Se pueden subir múltiples fotos por receta. |
+| 2  | Solo el creador puede añadir fotos. |
+
+Feature: Añadir fotos del proceso
+
+Scenario: Añadir múltiples fotos  
+  Given el usuario es creador de la receta  
+  When sube varias imágenes  
+  Then se almacenan correctamente asociadas a la receta  
+
+---
+
+## HU. 6. Zair Montoya  
+
+Como usuario productor, quiero poder eliminar fotos que haya subido en una receta y no me gusten para no bajar la calidad de la receta que subí al sistema.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | Solo el creador puede eliminar fotos de su receta. |
+| 2  | La foto debe existir previamente. |
+
+Feature: Eliminar fotos
+
+Scenario: Eliminación exitosa  
+  Given el usuario es creador de la receta  
+  When elimina una foto asociada  
+  Then la imagen se elimina correctamente  
+
+---
+
+## HU. 7. Zair Montoya  
+
+Como usuario consumidor, quiero poder ver las fotos que se han publicado y anexado a una receta para tener una idea al momento de ir siguiendo la receta.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | Se deben mostrar todas las fotos asociadas a la receta existente. |
+| 2  | No se deben mostrar fotos eliminadas. |
+
+Feature: Visualizar fotos de receta
+
+Scenario: Visualización correcta  
+  Given la receta tiene fotos asociadas  
+  When el usuario accede a la receta  
+  Then se muestran las imágenes correctamente  
+
+---
+
+## HU. 8. Zair Montoya  
+
+Como usuario consumidor, quiero calificar recetas con estrellas (1-5) después de prepararlas para recordar cuáles me gustaron más y así, otras personas puedan ver la calificación.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | La calificación debe estar entre 1 y 5. |
+| 2  | Solo se pueden calificar recetas existentes. |
+| 3  | Un usuario solo puede calificar una vez cada receta. |
+
+Feature: Calificar receta
+
+Scenario: Calificación válida  
+  Given el usuario ha preparado la receta  
+  When asigna una calificación válida  
+  Then la calificación se guarda correctamente  
+
+Scenario: Calificación fuera de rango  
+  Given el usuario ingresa una calificación menor a 1 o mayor a 5  
+  When intenta enviarla  
+  Then el sistema muestra un mensaje de error  
+
+---
+
+## HU. 9. Zair Montoya  
+
+Como usuario consumidor, quiero marcar recetas como favoritas para tener acceso rápido a las que preparo con más frecuencia.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | Solo se pueden marcar recetas existentes. |
+| 2  | Se debe poder desmarcar una receta como favorita. |
+
+Feature: Marcar receta como favorita
+
+Scenario: Marcado exitoso  
+  Given la receta existe  
+  When el usuario la marca como favorita  
+  Then queda guardada en su lista de favoritos  
+
+Scenario: Desmarcar favorita  
+  Given la receta está marcada como favorita  
+  When el usuario la desmarca  
+  Then se elimina de su lista de favoritos  
+
+---
+
+## HU. 10. Zair Montoya  
+
+Como usuario consumidor, quiero añadir comentarios a una receta para que otros usuarios puedan leer mis reseñas y realizar una mejor preparación del plato.
+
+### Criterios de Aceptación
+
+| Nº | Criterio |
+|----|----------|
+| 1  | El comentario no puede estar vacío. |
+| 2  | Solo se pueden comentar recetas existentes. |
+
+Feature: Comentar receta
+
+Scenario: Comentario exitoso  
+  Given la receta existe  
+  When el usuario escribe un comentario válido  
+  Then el comentario se guarda correctamente  
+
+Scenario: Comentario vacío  
+  Given el usuario no escribe texto  
+  When intenta enviar el comentario  
+  Then el sistema muestra un mensaje de error  
+
+## Funcionalidad CRUD en HU. 11; HU. 12; HU. 13; HU. 14.
 
 ## HU. 11. Miguel Roa 
 
