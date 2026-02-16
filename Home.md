@@ -247,7 +247,7 @@ Scenario: Comentario vacío
 
 ---
 
-## Funcionalidad CRUD en HU. 11; HU. 12; HU. 13; HU. 14.
+# Funcionalidad CRUD en HU. 11; HU. 12; HU. 13; HU. 14.
 
 ## HU. 11. Miguel Roa 
 
@@ -377,7 +377,7 @@ Then el sistema muestra un mensaje indicando que no tiene recetas
 
 ---
 
-## Funcionalidad para filtrar por rango calórico
+# Funcionalidad para filtrar por rango calórico
 
 ## HU. 15. Miguel Roa 
 
@@ -409,7 +409,7 @@ Then el sistema muestra un mensaje informativo
 
 ---
 
-## Funcionalidad para consultar historial de recetas
+# Funcionalidad para consultar historial de recetas
 
 ## HU. 16. Miguel Roa 
 
@@ -437,7 +437,7 @@ Then el sistema muestra un mensaje indicando que no hay registros
 
 ---
 
-## Funcionalidad para creación y autenticación de un perfil
+# Funcionalidad para creación y autenticación de un perfil
 
 ## HU. 17. Miguel Roa 
 
@@ -500,7 +500,7 @@ Then la cuenta se bloquea temporalmente
 
 ---
 
-## Funcionalidad CRUD en HU. 19; HU. 20; HU. 21; HU. 22.
+# Funcionalidad CRUD en HU. 19; HU. 20; HU. 21; HU. 22.
 
 ## HU. 19. David Forero
 
@@ -593,7 +593,7 @@ Then la asociación se elimina correctamente
 
 ---
 
-## Funcionalidad para Asistente de cocina conversacional (Chatbot)
+# Funcionalidad para Asistente de cocina conversacional (Chatbot)
 
 ## HU. 23. David Forero
 
@@ -638,7 +638,7 @@ And relacionada con cocina
 
 ---
 
-## Funcionalidad para listar recetas mejor valoradas
+# Funcionalidad para listar recetas mejor valoradas
 
 ## HU. 25. David Forero
 
