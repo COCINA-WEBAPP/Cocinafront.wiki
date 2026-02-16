@@ -915,3 +915,10 @@ And solo recetas existentes
 Listado de mis recetas top ordenadas de forma descendente:
 
 <img width="902" height="161" alt="image" src="https://github.com/user-attachments/assets/0c6102a7-a061-4996-9cf9-156ea85caa40" />
+
+---
+
+# Análisis de usabilidad y accesibilidad.
+
+
+
