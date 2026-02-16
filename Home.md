@@ -558,6 +558,11 @@ Given la contraseña tiene menos de 8 caracteres
 When intenta registrarse  
 Then el sistema muestra un mensaje de error  
 
+Opción para iniciar sesión o registrarse:
+
+<img width="479" height="398" alt="image" src="https://github.com/user-attachments/assets/06447473-38aa-4d58-ad7b-e38292a113c8" />
+
+
 ---
 
 ## HU. 18. Miguel Roa 
@@ -587,6 +592,11 @@ Given el usuario falla 5 intentos consecutivos
 When intenta iniciar sesión nuevamente  
 Then la cuenta se bloquea temporalmente  
 
+Una vez registrado:
+
+<img width="892" height="194" alt="image" src="https://github.com/user-attachments/assets/914c4ca7-e9ba-4048-9608-11a315e57314" />
+
+
 ---
 
 # Funcionalidad CRUD en HU. 19; HU. 20; HU. 21; HU. 22.
@@ -613,6 +623,11 @@ Given el nombre contiene números o está vacío
 When intenta crear la etiqueta  
 Then el sistema muestra un mensaje de error  
 
+Opción para crear nueva etiquetas:
+
+<img width="423" height="120" alt="image" src="https://github.com/user-attachments/assets/84bd1f8c-c8d2-43b0-b7fc-83db70cef2e6" />
+
+
 ---
 
 ## HU. 20. David Forero
@@ -636,6 +651,11 @@ Scenario: Sin recetas asociadas
 Given no existen recetas con esa etiqueta  
 When se consulta  
 Then el sistema muestra un mensaje informativo  
+
+Listado de etiquetas asociados a una receta:
+
+<img width="423" height="120" alt="image" src="https://github.com/user-attachments/assets/8869bdf0-b7a4-4a65-b4da-f4134f053024" />
+
 
 ---
 
@@ -661,6 +681,11 @@ Given la receta ya tiene la etiqueta
 When intenta añadirla nuevamente  
 Then el sistema bloquea la acción  
 
+Listado de etiquetas ya existentes:
+
+<img width="438" height="289" alt="image" src="https://github.com/user-attachments/assets/61d88a89-392b-4b26-8010-afebe02d9406" />
+
+
 ---
 
 ## HU. 22. David Forero
@@ -679,6 +704,11 @@ Scenario: Eliminación exitosa
 Given la receta pertenece al usuario  
 When elimina una etiqueta asociada  
 Then la asociación se elimina correctamente  
+
+Opción 'x' para eliminar una etiqueta:
+
+<img width="105" height="41" alt="image" src="https://github.com/user-attachments/assets/4fbad280-7716-4ca3-910b-8be2ab6f4950" />
+
 
 ---
 
@@ -704,6 +734,11 @@ When la IA responde
 Then sugiere un ingrediente coherente  
 And relacionado con cocina  
 
+ChatBot para sustitución de ingredientes:
+
+<img width="328" height="384" alt="image" src="https://github.com/user-attachments/assets/2b691438-ac17-41ad-9cb1-7ab57134cdc4" />
+
+
 ---
 
 ## HU. 24. David Forero
@@ -724,6 +759,11 @@ Given el usuario consulta un término culinario
 When la IA responde  
 Then proporciona una definición clara  
 And relacionada con cocina  
+
+ChatBot para explicar un concepto:
+
+<img width="328" height="384" alt="image" src="https://github.com/user-attachments/assets/b850330d-f622-4917-920a-bc9cdff068c5" />
+
 
 ---
 
@@ -747,3 +787,7 @@ Given existen recetas con valoraciones
 When el usuario consulta el listado  
 Then se muestran ordenadas de mayor a menor calificación  
 And solo recetas existentes  
+
+Listado de mis recetas top ordenadas de forma descendente:
+
+<img width="902" height="161" alt="image" src="https://github.com/user-attachments/assets/0c6102a7-a061-4996-9cf9-156ea85caa40" />
