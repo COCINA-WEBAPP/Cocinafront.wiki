@@ -135,7 +135,7 @@ https://www.figma.com/make/Z1Tnzp4d2ssDmPSfVmjzgO/Receta-y-lista-de-compras?t=ow
 
 O descargable:
 
-https://github.com/COCINA-WEBAPP/Cocinafront/blob/main/PrototipoFigma.make.zip
+https://raw.githubusercontent.com/COCINA-WEBAPP/Cocinafront/blob/main/PrototipoFigma.make.zip
 
 
 # Historias de Usuario detalladas:
