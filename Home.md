@@ -920,5 +920,23 @@ Listado de mis recetas top ordenadas de forma descendente:
 
 # Análisis de usabilidad y accesibilidad.
 
+## Patrones de navegación seleccionados:
+
+En cuanto a patrones de navegación, se decidió usar el de Menú. Justamente, se integra en la parte superior un NavBar que permite al usuario seleccionar una opción distinta, y lo redirija a la que corresponda. Esta decisión se tomó dado que hay diversas funcionalidades bien específicas para la aplicación, y no tiene sentido moverse a través de ellas por medio de buscadores.
+Sin embargo, es importante mencionar que el buscador lo utilizamos para filtrar recetas.
+
+## Lineamientos
+
+En este caso, se escogió una paleta de colores correspondiente a colores que se podrían encontrar en los alimentos (esto con el objetivo de familiarizar al usuario). Adicionalmente, esta aplicación WEB es tal que se usa una tipografía jerárquica: justamente, para los títulos de las recetas y de las misams páginas, se utilizan font-size de mayor magnitud, pues justamente esa es la información que le permite guiarse al usuario. Adicionalmente, notemos que los colores corresponden a tonos oscuros que no se confunden con el fondo de cada pantalla. Por lo tanto, se usan tamaños jerárquicos para poder guiar de mejor manera al usuario. Finalmente, en cuanto a navegación por teclado, esta se limita a únicamente un buscador para buscar una receta en específico:notemos que esto facilita al momento de consultar alguna receta, al no tener que buscar entre las miles que se puedan llegar a presentar.
+
+## Decisiones
+
+En cuanto a las decisiones tomadas, ya se mencionó un poco de esto en el apartado previo: específicamente, se tiene un gran buscador que le evita al usuario tener que bajar entre cientos de recetas, y directamente buscar la receta indicada. Otra decisión clave de diseño es poner como protagonista de la página las recetas: notemos que apenas uno va a la página principal, está el listado de las diversas recetas que son precisamente las protagonistas y los objetos de mayor interés. Por tal motivo, es algo que le mostramos directamente al usuario, cómo un mecanismo de Catch-up.
+
+## Criterios WCAG
+
+En este caso, la discapacidad auditiva es un aspecto que se encuentra completamente resuelto, pues para interactuar con la página no se requiere de algún audio o acción de escucha. Asimismo, para discapacidades cognitivas y la 'sobrecarga de información e información poco clara' se resuelven por medio del buscador que limitan el espectro de diversas recetas y no saturar al usuario de información.
+
+
 
 
