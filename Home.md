@@ -8,6 +8,12 @@
 
 ---
 
+# Actividades hechas
+
+- David Elias: diseño de Prototipos en Figma
+- Zair Montoya: diseño de Prototipos en Figma
+- Tomás Hernández: historias de usuario detalladas de HU. 1 hasta la HU. 10
+- Miguel Roa: historias de usuario detalladas de HU. 11 hasta la HU. 25 + corrección prototipos en Figma + análisis usabilidad/accesibilidad + motivación y estructura de la Wiki
 
 # Motivación
 
