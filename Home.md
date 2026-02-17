@@ -92,30 +92,34 @@ Para satisfacer con esta entrega, se incluyó un botón para escoger el idioma:
 Las funcionalidades internacionales son:
 
 - Funcionalidad CRUD de crear recetas.
-
 <img width="773" height="519" alt="image" src="https://github.com/user-attachments/assets/63e38bb0-c8da-41ed-9f28-69a11b850866" />
-
 <img width="767" height="521" alt="image" src="https://github.com/user-attachments/assets/0a00444b-5d97-45ab-ada0-7652378cdc5b" />
-
 
 - Funcionalidad de ingresar/registrarse:
 <img width="472" height="358" alt="image" src="https://github.com/user-attachments/assets/fd01168a-8fd7-454e-8e23-ec909b513cef" />
 <img width="474" height="351" alt="image" src="https://github.com/user-attachments/assets/e88dbd26-032e-4b3e-8a0a-06dc9b4c686b" />
 
 - Funcionalidad listar mis mejores recetas:
-
 <img width="905" height="165" alt="image" src="https://github.com/user-attachments/assets/e0e9a782-4c13-4e69-859d-5a127f035d07" />
 <img width="883" height="162" alt="image" src="https://github.com/user-attachments/assets/c5573f14-6ee8-444a-90d4-27828a585759" />
 
 - Funcionalidad historial:
-
 <img width="448" height="464" alt="image" src="https://github.com/user-attachments/assets/e48bba19-07b1-4036-8ddc-548776176351" />
-<img width="462" height="482" alt="image" src="https://github.com/user-attachments/assets/2965aac3-4908-49bd-b114-a01edb91f79d" />
+<img width="333" height="353" alt="image" src="https://github.com/user-attachments/assets/40ca588a-454e-48e8-ac3f-b59ef8e8f5a5" />
 
-- Funcionalidad Chatbot.
-- Funcionalidad agregar a favoritos.
-- Funcionalidad agregar igredientes de forma automática.
+- Funcionalidad Chatbot:
+<img width="406" height="571" alt="image" src="https://github.com/user-attachments/assets/27ffe09a-05cc-4c11-98e2-2e4e33301ef4" />
+<img width="414" height="584" alt="image" src="https://github.com/user-attachments/assets/d77c4e99-851e-4992-9af6-0b48c62d5db2" />
 
+- Funcionalidad agregar a favoritos:
+<img width="345" height="287" alt="image" src="https://github.com/user-attachments/assets/ca3c1ae6-d468-446d-9ddc-c1ae4a5ad6ba" />
+<img width="349" height="283" alt="image" src="https://github.com/user-attachments/assets/be4dcd6d-b8a8-4244-bdbe-90c5bd13f7ac" />
+
+- Funcionalidad agregar igredientes de forma automática:
+<img width="352" height="268" alt="image" src="https://github.com/user-attachments/assets/a93c635c-f236-4646-b236-38a692450fd4" />
+<img width="359" height="445" alt="image" src="https://github.com/user-attachments/assets/8f32ca54-5bfb-48f6-a300-05c35f7da0b2" />
+<img width="350" height="267" alt="image" src="https://github.com/user-attachments/assets/2908408c-115b-44d4-9065-dbae07691a19" />
+<img width="349" height="438" alt="image" src="https://github.com/user-attachments/assets/2b16a2db-184a-4fef-8ecc-189ada22e56c" />
 
 ---
 
@@ -782,10 +786,9 @@ Given no existen recetas con esa etiqueta
 When se consulta  
 Then el sistema muestra un mensaje informativo  
 
-Listado de etiquetas asociados a una receta:
+Listado de recetas asociadas a una etiqueta:
 
-<img width="423" height="120" alt="image" src="https://github.com/user-attachments/assets/8869bdf0-b7a4-4a65-b4da-f4134f053024" />
-
+<img width="336" height="538" alt="image" src="https://github.com/user-attachments/assets/4180e203-497e-44e4-8a6f-0459bd66f203" />
 
 ---
 
