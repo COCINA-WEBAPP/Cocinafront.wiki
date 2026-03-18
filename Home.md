@@ -137,6 +137,13 @@ O descargable:
 
 https://github.com/COCINA-WEBAPP/Cocinafront/blob/main/PrototipoFigma.make.zip
 
+# Entrega Ciclo 1 Front:
+
+Es importante mencionar que, con sugerencia del profesor, se añadió una nueva página adicional/principal para la aplicación:
+
+<img width="1365" height="637" alt="image" src="https://github.com/user-attachments/assets/38fc353e-e1c2-4661-91cb-563580a2a7ae" />
+
+Esta misma página adicional también se puso en Figma para mantener la limpieza y coherencia.
 
 # Historias de Usuario detalladas:
 
@@ -171,13 +178,17 @@ Scenario: Receta inexistente
 
 Ejemplo en ejecución:
 
-Al darle a comprar:
+Al inicio la lista se encuentra vacía:
 
-<img width="1000" height="477" alt="image" src="https://github.com/user-attachments/assets/acb1add2-2d8b-41cb-b090-d405642b5f0f" />
+<img width="1365" height="400" alt="image" src="https://github.com/user-attachments/assets/3197f70b-69b5-46f9-b38f-4ea926054f24" />
 
-Se añaden los ingredientes:
+Al darle a agregar a la lista:
 
-<img width="704" height="493" alt="image" src="https://github.com/user-attachments/assets/ffe9b451-e450-41ad-b5fb-10f7503bd3fa" />
+<img width="740" height="459" alt="image" src="https://github.com/user-attachments/assets/c14b889b-9bf4-4fc3-8018-74f7d741e7ab" />
+
+Se añaden todos los ingredientes correspondientes a la lista de compras:
+
+<img width="1365" height="639" alt="image" src="https://github.com/user-attachments/assets/1eb32f39-c6b5-4b0c-acb7-f58d266188dc" />
 
 
 ---
@@ -206,9 +217,9 @@ Scenario: Intento de marcar ingrediente inexistente
   When intenta marcarlo  
   Then el sistema bloquea la acción  
 
-Para los ingredientes, se incluye la opción de 'ya tengo':
+Al marcar un ingrediente en la casa, se quita de tener que comprarlos:
 
-<img width="704" height="493" alt="image" src="https://github.com/user-attachments/assets/449e716b-95b5-421f-9d00-1deba556e021" />
+<img width="811" height="350" alt="image" src="https://github.com/user-attachments/assets/598eab41-4b9f-4229-9565-ebd7215ecf4c" />
 
 
 ---
@@ -231,9 +242,9 @@ Scenario: Agrupación correcta
   When solicita agrupar por categoría  
   Then los ingredientes se muestran organizados por tipo  
 
-Los ingredientes vienen ya categorizados:
+Los ingredientes vienen ya categorizados de forma automatica:
 
-<img width="704" height="493" alt="image" src="https://github.com/user-attachments/assets/c8cdf310-6e83-4ff3-a104-64ea63ea90c4" />
+<img width="804" height="563" alt="image" src="https://github.com/user-attachments/assets/d7d379a0-8766-45c7-8218-c2a98a84d0ec" />
 
 
 ---
