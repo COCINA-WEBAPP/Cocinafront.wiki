@@ -360,6 +360,12 @@ Scenario: Visualización correcta
   When el usuario accede a la receta  
   Then se muestran las imágenes correctamente  
 
+Al ingresar a la seccion de galeria de la receta:
+<img width="748" height="192" alt="image" src="https://github.com/user-attachments/assets/24240766-2ef9-49b5-afc3-a142b43a7fbc" />
+
+Se pueden ver la imagenes asociadas en formato de carrusel y cuadrilla:
+<img width="771" height="643" alt="image" src="https://github.com/user-attachments/assets/0af3f0ad-d9ad-47b1-bebb-8ad41706381a" />
+
 ---
 
 
@@ -390,8 +396,11 @@ Scenario: Calificación fuera de rango
   When intenta enviarla  
   Then el sistema muestra un mensaje de error  
 
-<img width="982" height="193" alt="image" src="https://github.com/user-attachments/assets/f6519d0b-d67e-43e8-974a-52f465dbe489" />
+Se ingresa a la seccion de reseñas y se formula una nueva reseña con calificacion:
+<img width="736" height="315" alt="image" src="https://github.com/user-attachments/assets/88b3479f-9264-4d8c-8652-36283c942ea9" />
 
+La reseña se publica junto a su calificacion:
+<img width="694" height="89" alt="image" src="https://github.com/user-attachments/assets/661fd315-9ad6-431c-bd52-0e424125863d" />
 
 ---
 
@@ -418,8 +427,9 @@ Scenario: Desmarcar favorita
   When el usuario la desmarca  
   Then se elimina de su lista de favoritos  
 
-<img width="983" height="469" alt="image" src="https://github.com/user-attachments/assets/126f5826-9916-419b-bbc1-971cc1bf1631" />
-
+Se marca la receta como favorita dentro de su detalle o desde la exploracion:
+<img width="744" height="143" alt="image" src="https://github.com/user-attachments/assets/8152c753-af32-4fb1-b2f6-cd92fef27b3f" />
+<img width="338" height="481" alt="image" src="https://github.com/user-attachments/assets/a30a008e-971d-4600-866e-78ae0ca8b66a" />
 
 ---
 
@@ -446,8 +456,11 @@ Scenario: Comentario vacío
   When intenta enviar el comentario  
   Then el sistema muestra un mensaje de error  
 
-<img width="978" height="185" alt="image" src="https://github.com/user-attachments/assets/8e6fa812-4f84-4256-9794-0bc8aab16c53" />
+Se ingresa a la seccion de reseñas y se formula una nueva reseña con calificacion:
+<img width="736" height="315" alt="image" src="https://github.com/user-attachments/assets/88b3479f-9264-4d8c-8652-36283c942ea9" />
 
+La reseña se publica junto a su calificacion:
+<img width="694" height="89" alt="image" src="https://github.com/user-attachments/assets/661fd315-9ad6-431c-bd52-0e424125863d" />
 
 ---
 
@@ -489,15 +502,11 @@ And no permite guardar la receta
 
 Opción para crear una receta:
 
-<img width="763" height="525" alt="image" src="https://github.com/user-attachments/assets/79cb97a7-9776-46b2-9bf5-d0648b48f0c4" />
-
-<img width="361" height="58" alt="image" src="https://github.com/user-attachments/assets/55b1c58b-07d7-488c-8976-ad465eb22284" />
+<img width="640" height="870" alt="image" src="https://github.com/user-attachments/assets/b7669849-3e24-425e-9755-a6d152637746" />
 
 Con su correspondiente reflejo en la lista de recetas:
 
-<img width="487" height="368" alt="image" src="https://github.com/user-attachments/assets/861059df-ecb3-40bf-bfb8-b5cc3604cf56" />
-
-
+<img width="1323" height="542" alt="image" src="https://github.com/user-attachments/assets/46e024f9-f3ce-4641-aff0-1a0c5dcecee0" />
 
 ---
 
@@ -533,8 +542,8 @@ When elimina todos los ingredientes
 Then el sistema muestra un mensaje de error  
 And no permite guardar los cambios  
 
-<img width="971" height="574" alt="image" src="https://github.com/user-attachments/assets/536fe536-c55e-46f1-9ecb-e8ba1f24c638" />
-
+Opcion para editar una receta:
+<img width="715" height="879" alt="image" src="https://github.com/user-attachments/assets/7a3ca396-7f60-433f-a173-bfae48632ac8" />
 
 ---
 
@@ -568,12 +577,9 @@ Given el usuario no es el creador
 When intenta eliminar la receta  
 Then el sistema bloquea la acción  
 
-Opción de eliminar:
-
-<img width="773" height="529" alt="image" src="https://github.com/user-attachments/assets/e15ea50e-c8e6-4dda-bc54-50507dbbf6d1" />
-
-<img width="356" height="54" alt="image" src="https://github.com/user-attachments/assets/a0e8a765-1c48-462a-8c89-969f3b29afcc" />
-
+Se elige la opción de eliminar en el detalle de la receta:
+<img width="750" height="169" alt="image" src="https://github.com/user-attachments/assets/dd187087-19e1-4ae1-ad94-b71f8de35326" />
+<img width="779" height="252" alt="image" src="https://github.com/user-attachments/assets/d6e5595a-f518-4e0e-973e-14d573f76f86" />
 
 ---
 
@@ -601,10 +607,11 @@ Given el usuario no ha creado recetas
 When accede al listado  
 Then el sistema muestra un mensaje indicando que no tiene recetas  
 
-En el perfil del usuario se listan las recetas:
+En el perfil del usuario se elige la opcion de mis recetas:
+<img width="590" height="414" alt="image" src="https://github.com/user-attachments/assets/c2576515-96bf-4ae4-acbf-2e8834bbb94a" />
 
-<img width="994" height="584" alt="image" src="https://github.com/user-attachments/assets/63de6548-b113-45c0-9b71-a67b0bcb8bc7" />
-
+Se listan las recetas del usuario:
+<img width="569" height="793" alt="image" src="https://github.com/user-attachments/assets/28c05ce6-aca7-44d1-aabf-28bd1c01dc87" />
 
 ---
 
@@ -638,10 +645,8 @@ Given no existen recetas dentro del rango definido
 When aplica el filtro  
 Then el sistema muestra un mensaje informativo  
 
-Filtro:
-
-<img width="962" height="151" alt="image" src="https://github.com/user-attachments/assets/a9e3d446-b824-45ea-94b0-9175b769278d" />
-
+En la parte de filtros se definen los rangos caloricos para filtrar:
+<img width="288" height="567" alt="image" src="https://github.com/user-attachments/assets/4d4ab156-477c-4c0d-9f4c-090044b95a36" />
 
 ---
 
@@ -671,10 +676,9 @@ Given el usuario no ha preparado recetas
 When accede al historial  
 Then el sistema muestra un mensaje indicando que no hay registros  
 
-Historial de recetas:
+Se elige la opcion de historial de recetas desde la vista de perfil:
 
-<img width="678" height="522" alt="image" src="https://github.com/user-attachments/assets/08a7ed39-eda8-41d8-ac03-6a7fbabf77a8" />
-
+<img width="582" height="737" alt="image" src="https://github.com/user-attachments/assets/7be86aaf-2c27-4d52-98f1-6d47d8f53cca" />
 
 ---
 
@@ -711,11 +715,8 @@ When intenta registrarse
 Then el sistema muestra un mensaje de error  
 
 Opción para iniciar sesión o registrarse:
-
-<img width="479" height="398" alt="image" src="https://github.com/user-attachments/assets/06447473-38aa-4d58-ad7b-e38292a113c8" />
-
-<img width="457" height="563" alt="image" src="https://github.com/user-attachments/assets/c38eb12c-e1a9-4c79-b0b7-b2e2f45072d5" />
-
+<img width="420" height="452" alt="image" src="https://github.com/user-attachments/assets/ff62957a-db82-42ad-909c-9e448999dd09" />
+<img width="407" height="609" alt="image" src="https://github.com/user-attachments/assets/7aae464e-6a8b-42d5-875d-ebdd281d80c4" />
 
 ---
 
@@ -747,12 +748,7 @@ When intenta iniciar sesión nuevamente
 Then la cuenta se bloquea temporalmente  
 
 Una vez registrado:
-
-<img width="892" height="194" alt="image" src="https://github.com/user-attachments/assets/914c4ca7-e9ba-4048-9608-11a315e57314" />
-
-<img width="455" height="465" alt="image" src="https://github.com/user-attachments/assets/3f732450-dd76-4187-9c7a-56c6fd843886" />
-
-
+<img width="585" height="417" alt="image" src="https://github.com/user-attachments/assets/2df7a293-b7c3-4250-ab1c-7dfecc59ef03" />
 
 ---
 
@@ -781,9 +777,7 @@ When intenta crear la etiqueta
 Then el sistema muestra un mensaje de error  
 
 Opción para crear nueva etiquetas:
-
-<img width="423" height="120" alt="image" src="https://github.com/user-attachments/assets/84bd1f8c-c8d2-43b0-b7fc-83db70cef2e6" />
-
+<img width="632" height="121" alt="image" src="https://github.com/user-attachments/assets/d598a3fb-d619-4d7b-a278-a30cc6cfc9ed" />
 
 ---
 
@@ -810,8 +804,7 @@ When se consulta
 Then el sistema muestra un mensaje informativo  
 
 Listado de recetas asociadas a una etiqueta:
-
-<img width="336" height="538" alt="image" src="https://github.com/user-attachments/assets/4180e203-497e-44e4-8a6f-0459bd66f203" />
+<img width="713" height="584" alt="image" src="https://github.com/user-attachments/assets/f4877bf1-ca34-40c8-a2ec-d34a6849a187" />
 
 ---
 
@@ -838,9 +831,7 @@ When intenta añadirla nuevamente
 Then el sistema bloquea la acción  
 
 Listado de etiquetas ya existentes:
-
-<img width="438" height="289" alt="image" src="https://github.com/user-attachments/assets/61d88a89-392b-4b26-8010-afebe02d9406" />
-
+<img width="619" height="140" alt="image" src="https://github.com/user-attachments/assets/a84e231a-ccdf-4029-a697-1197bdd3d2f7" />
 
 ---
 
@@ -861,10 +852,9 @@ Given la receta pertenece al usuario
 When elimina una etiqueta asociada  
 Then la asociación se elimina correctamente  
 
-Opción 'x' para eliminar una etiqueta:
-
-<img width="105" height="41" alt="image" src="https://github.com/user-attachments/assets/4fbad280-7716-4ca3-910b-8be2ab6f4950" />
-
+Click en etiqueta verde para eliminar una etiqueta:
+<img width="644" height="184" alt="image" src="https://github.com/user-attachments/assets/61e9e977-234b-4c82-94ff-33e1b1e7a8ae" />
+<img width="636" height="179" alt="image" src="https://github.com/user-attachments/assets/73f03874-5253-4942-9cea-60efc05e463e" />
 
 ---
 
@@ -890,10 +880,8 @@ When la IA responde
 Then sugiere un ingrediente coherente  
 And relacionado con cocina  
 
-ChatBot para sustitución de ingredientes:
-
-<img width="328" height="384" alt="image" src="https://github.com/user-attachments/assets/2b691438-ac17-41ad-9cb1-7ab57134cdc4" />
-
+ChatBot para sustitución de ingredientes (ChefBot):
+<img width="346" height="513" alt="image" src="https://github.com/user-attachments/assets/93c15021-7d95-4939-8375-b3694fa44e26" />
 
 ---
 
@@ -917,9 +905,7 @@ Then proporciona una definición clara
 And relacionada con cocina  
 
 ChatBot para explicar un concepto:
-
-<img width="328" height="384" alt="image" src="https://github.com/user-attachments/assets/b850330d-f622-4917-920a-bc9cdff068c5" />
-
+<img width="346" height="513" alt="image" src="https://github.com/user-attachments/assets/608c4fc6-6231-49ec-a9b9-b93ddb0fe4a1" />
 
 ---
 
@@ -944,9 +930,8 @@ When el usuario consulta el listado
 Then se muestran ordenadas de mayor a menor calificación  
 And solo recetas existentes  
 
-Listado de mis recetas top ordenadas de forma descendente:
-
-<img width="902" height="161" alt="image" src="https://github.com/user-attachments/assets/0c6102a7-a061-4996-9cf9-156ea85caa40" />
+Listado de mis recetas top ordenadas de forma descendente en vista de perfil:
+<img width="583" height="305" alt="image" src="https://github.com/user-attachments/assets/8a757c5b-6f37-4bc1-a4b5-52b94c8ec09d" />
 
 ---
 
