@@ -608,9 +608,11 @@ When accede al listado
 Then el sistema muestra un mensaje indicando que no tiene recetas  
 
 En el perfil del usuario se elige la opcion de mis recetas:
+
 <img width="590" height="414" alt="image" src="https://github.com/user-attachments/assets/c2576515-96bf-4ae4-acbf-2e8834bbb94a" />
 
 Se listan las recetas del usuario:
+
 <img width="569" height="793" alt="image" src="https://github.com/user-attachments/assets/28c05ce6-aca7-44d1-aabf-28bd1c01dc87" />
 
 ---
@@ -646,6 +648,7 @@ When aplica el filtro
 Then el sistema muestra un mensaje informativo  
 
 En la parte de filtros se definen los rangos caloricos para filtrar:
+
 <img width="288" height="567" alt="image" src="https://github.com/user-attachments/assets/4d4ab156-477c-4c0d-9f4c-090044b95a36" />
 
 ---
@@ -715,6 +718,7 @@ When intenta registrarse
 Then el sistema muestra un mensaje de error  
 
 Opción para iniciar sesión o registrarse:
+
 <img width="420" height="452" alt="image" src="https://github.com/user-attachments/assets/ff62957a-db82-42ad-909c-9e448999dd09" />
 <img width="407" height="609" alt="image" src="https://github.com/user-attachments/assets/7aae464e-6a8b-42d5-875d-ebdd281d80c4" />
 
@@ -748,6 +752,7 @@ When intenta iniciar sesión nuevamente
 Then la cuenta se bloquea temporalmente  
 
 Una vez registrado:
+
 <img width="585" height="417" alt="image" src="https://github.com/user-attachments/assets/2df7a293-b7c3-4250-ab1c-7dfecc59ef03" />
 
 ---
@@ -777,6 +782,7 @@ When intenta crear la etiqueta
 Then el sistema muestra un mensaje de error  
 
 Opción para crear nueva etiquetas:
+
 <img width="632" height="121" alt="image" src="https://github.com/user-attachments/assets/d598a3fb-d619-4d7b-a278-a30cc6cfc9ed" />
 
 ---
@@ -831,6 +837,7 @@ When intenta añadirla nuevamente
 Then el sistema bloquea la acción  
 
 Listado de etiquetas ya existentes:
+
 <img width="619" height="140" alt="image" src="https://github.com/user-attachments/assets/a84e231a-ccdf-4029-a697-1197bdd3d2f7" />
 
 ---
@@ -881,6 +888,7 @@ Then sugiere un ingrediente coherente
 And relacionado con cocina  
 
 ChatBot para sustitución de ingredientes (ChefBot):
+
 <img width="346" height="513" alt="image" src="https://github.com/user-attachments/assets/93c15021-7d95-4939-8375-b3694fa44e26" />
 
 ---
@@ -905,6 +913,7 @@ Then proporciona una definición clara
 And relacionada con cocina  
 
 ChatBot para explicar un concepto:
+
 <img width="346" height="513" alt="image" src="https://github.com/user-attachments/assets/608c4fc6-6231-49ec-a9b9-b93ddb0fe4a1" />
 
 ---
