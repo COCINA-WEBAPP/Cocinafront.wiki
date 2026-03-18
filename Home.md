@@ -269,13 +269,21 @@ Scenario: Subida exitosa
   When sube una foto principal válida  
   Then la imagen se guarda como portada  
 
-Al momento de crear una receta, se puede subir foto principal:
+Al momento de subir una foto, esta sale:
 
-<img width="392" height="329" alt="image" src="https://github.com/user-attachments/assets/1e3ce8fd-3628-418b-84e0-20622ae8a7cf" />
+<img width="381" height="431" alt="image" src="https://github.com/user-attachments/assets/669b2646-038a-480e-9fea-b141fd26d46a" />
 
-Y esta aparece en la portada:
+Se permite subir el link URL o un archivo interno:
 
-<img width="483" height="378" alt="image" src="https://github.com/user-attachments/assets/48e78dbd-6f73-4843-b9dc-b302271cdc2d" />
+<img width="356" height="230" alt="image" src="https://github.com/user-attachments/assets/b0a7ac83-f283-46f4-8aef-bdf9dea15de9" />
+
+Y se coloca:
+
+<img width="348" height="357" alt="image" src="https://github.com/user-attachments/assets/5db18c11-dd0f-4cc1-a709-93e47a234ab5" />
+
+Y sale en la portada de la receta:
+
+<img width="750" height="457" alt="image" src="https://github.com/user-attachments/assets/306c3250-8fbf-4277-9096-bef35a9fe0b1" />
 
 
 ---
@@ -298,9 +306,13 @@ Scenario: Añadir múltiples fotos
   When sube varias imágenes  
   Then se almacenan correctamente asociadas a la receta  
 
-Al ir creando y/o modificando una receta:
+Se añaden varias fotos:
 
-<img width="841" height="134" alt="image" src="https://github.com/user-attachments/assets/cb7e8643-d6b3-40dd-9557-f47885b5dc1a" />
+<img width="646" height="157" alt="image" src="https://github.com/user-attachments/assets/a3f8018d-02ec-425e-a9d4-063196dec3dd" />
+
+O también, en cada paso:
+
+<img width="662" height="196" alt="image" src="https://github.com/user-attachments/assets/a0b3d036-dcb5-4faf-9e1d-6b78c89d5ea7" />
 
 
 ---
@@ -325,7 +337,7 @@ Scenario: Eliminación exitosa
 
 Al intentar mirar una imagen de la receta, se puede eliminar:
 
-<img width="581" height="466" alt="image" src="https://github.com/user-attachments/assets/ea4b919f-c3e2-40d1-b331-0c4b74100ff8" />
+<img width="120" height="117" alt="image" src="https://github.com/user-attachments/assets/66313399-af79-4389-8639-afad647f3cf2" />
 
 
 ---
@@ -350,7 +362,6 @@ Scenario: Visualización correcta
 
 ---
 
-<img width="997" height="565" alt="image" src="https://github.com/user-attachments/assets/ddc534b5-6340-4ed6-8826-fe8ce438cc32" />
 
 
 # Funcionalidad de Interacción Social
