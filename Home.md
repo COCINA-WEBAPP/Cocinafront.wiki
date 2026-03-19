@@ -17,7 +17,9 @@
 
 # Presentación 2 
 
+https://www.canva.com/design/DAHEXF2Rxkk/tFpzUQTo56aDr6buVgUsng/edit 
 
+https://uniandes-my.sharepoint.com/:p:/g/personal/de_foreroc1_uniandes_edu_co/IQAPYgIjC42fQbkI2k4BLfcvARWO9aAfx4pTAS8SwKmSxZw?e=NqcVKb
 
 # Motivación
 
