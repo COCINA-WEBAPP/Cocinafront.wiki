@@ -15,6 +15,10 @@
 - Tomás Hernández: historias de usuario detalladas de HU. 1 hasta la HU. 10
 - Miguel Roa: historias de usuario detalladas de HU. 11 hasta la HU. 25 + corrección prototipos en Figma + análisis usabilidad/accesibilidad + motivación y estructura de la Wiki
 
+# Presentación 2 
+
+
+
 # Motivación
 
 La principal motivación de esta página web es permitirle a las personas que no saben cocinar, aprender (o aquellas personas que tienen un campo limitado de repetorio culinario, expandirlo). Esta motivación se debe a una problemática encontrada que se menciona en la siguiente sección.
